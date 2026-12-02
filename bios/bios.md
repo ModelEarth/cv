@@ -14,10 +14,6 @@ Gary is a Data Engineer and Database Developer, specializing in designing, creat
 <!--[My Recent Work ~ Get In Touch](https://gary-mart.com)-->
 </div>
 ---
-<div class="bioText" markdown="1" bio="MounikaMullukuntla">
-## Mounika Mullukuntla
-Mounika is a Full-Stack Developer and AI/ML enthusiast with enterprise experience building responsive web applications, Python-backed REST APIs, and modern UI workflows. She has delivered production-grade retail and e-commerce platforms using React, Angular, and database-backed microservices, optimizing page performance, reducing load latency, and supporting real-time inventory and operations workflows.
-</div>
 
 <!--
 ---
@@ -78,21 +74,29 @@ Yogesh is a Data Scientist & Full-Stack Developer on a mission to unlock data's 
 <!-- broken [My Recent Work ~ Get In Touch](https://yogeshgajula.com) -->
 </div>
 ---
-![Yash Gondkar](YashGondkar/YashGondkar.jpg)
-<div class="bioText" markdown="1" bio="YashGondkar">
-## Yash Gondkar
-Yash architected our CodeChat RAG's concurrent three-stage [ingestion pipeline](/chat/ingestion/) (chunking → embedding → upserting), dramatically reducing processing time for large repository syncs. Built scikit-learn compatible Random Bits Forest wrapper achieving top accuracy.
-</div>
----
 ![Noor Fathima](NoorFathima/Noor-bio.jpeg)
 <div class="bioText" markdown="1" bio="NoorFathima">
 ## Noor Fathima
 Noor Fathima is a Software Developer and Data Engineer specializing in environmental data processing, API integration, and data pipeline automation. At ModelEarth/DreamStudio, she built a comprehensive EPD (Environmental Product Declaration) data pipeline processing 184,614+ products, integrated BuildingTransparency.org's EC3 and openEPD APIs, and developed Flask-based admin interfaces for running pipeline nodes from a web admin UI. Her work spans emissions data across 50 US states and 7 additional countries.
 </div>
 ---
+<!-- Hidden by .additionalBios in common/cv.js -->
+<div class="additionalBios" markdown="1">
+<!-- Not loaded while hidden: ![Yash Gondkar](YashGondkar/YashGondkar.jpg) -->
+<div class="bioText" markdown="1" bio="YashGondkar">
+## Yash Gondkar
+Yash architected our CodeChat RAG's concurrent three-stage [ingestion pipeline](/chat/ingestion/) (chunking → embedding → upserting), dramatically reducing processing time for large repository syncs. Built scikit-learn compatible Random Bits Forest wrapper achieving top accuracy.
+</div>
+---
+<div class="bioText" markdown="1" bio="MounikaMullukuntla">
+## Mounika Mullukuntla
+Mounika is a Full-Stack Developer and AI/ML enthusiast with enterprise experience building responsive web applications, Python-backed REST APIs, and modern UI workflows. She has delivered production-grade retail and e-commerce platforms using React, Angular, and database-backed microservices, optimizing page performance, reducing load latency, and supporting real-time inventory and operations workflows.
+</div>
+---
 <div class="bioText" markdown="1" bio="ShanmugaPriyaKannan">
 ## Shanmuga Priya Kannan
 Shanmuga Priya is a ServiceNow Developer specializing in ITSM, integrations and workflow automation, with a Master's in Computer Science from DePaul University. At Cognizant, for clients including Autodesk and Fortive, Shanmuga Priya developed REST APIs and 30+ custom workflows and catalog items, and integrated SAP, QlikView and Azure. Projects include a distributed PySpark pipeline on AWS EMR for 12M+ NYC taxi trip records and machine learning classifiers for lung cancer risk prediction.
+</div>
 </div>
 
 

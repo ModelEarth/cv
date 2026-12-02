@@ -1091,6 +1091,9 @@
       .bioList {
         --bio-image-size: 180px;
       }
+      .additionalBios {
+        display: none;
+      }
       #bioList hr {
         clear: both;
         opacity: 0;
